@@ -3,7 +3,7 @@ name: Publish to npm
 on:
   push:
     tags:
-      - 'v*'
+      - "v*"
 
 permissions:
   contents: read
@@ -38,4 +38,4 @@ jobs:
       - run: npm pack --dry-run
 
       - name: Publish package
-        run: npm publish --access public
+        run: npm stage publish --access public
