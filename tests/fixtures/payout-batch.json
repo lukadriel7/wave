@@ -1,0 +1,41 @@
+{
+  "id": "pb-185skxq8g1006",
+  "status": "complete",
+  "payouts": [
+    {
+      "id": "pt-185skxq9g100w",
+      "currency": "XOF",
+      "receive_amount": "1000",
+      "fee": "10",
+      "mobile": "+221555110219",
+      "name": "Fatou Ndiaye",
+      "status": "succeeded",
+      "timestamp": "2022-06-21T10:07:30Z"
+    },
+    {
+      "id": "pt-185skxqa0100y",
+      "currency": "XOF",
+      "receive_amount": "1200",
+      "fee": "10",
+      "mobile": "+221555110233",
+      "name": "Moustapha Mbaye",
+      "status": "processing",
+      "aggregated_merchant_id": "am-7lks22ap113t4",
+      "timestamp": "2022-06-21T10:07:30Z"
+    },
+    {
+      "id": "pt-185sw98jg1016",
+      "currency": "XOF",
+      "receive_amount": "16000",
+      "fee": "160",
+      "mobile": "+221555144081",
+      "name": "Mame Diop",
+      "status": "failed",
+      "payout_error": {
+        "error_code": "recipient-limit-exceeded",
+        "error_message": "The recipient has reached their monthly limit."
+      },
+      "timestamp": "2022-06-21T10:25:46Z"
+    }
+  ]
+}

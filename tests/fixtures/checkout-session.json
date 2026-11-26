@@ -1,0 +1,18 @@
+{
+  "id": "cos-18qq25rgr100a",
+  "amount": "1000",
+  "checkout_status": "complete",
+  "client_reference": null,
+  "currency": "XOF",
+  "error_url": "https://example.com/error",
+  "last_payment_error": null,
+  "business_name": "Papa's Penguins",
+  "payment_status": "succeeded",
+  "transaction_id": "TDH5TEWTLFE",
+  "aggregated_merchant_id": "am-7lks22ap113t4",
+  "success_url": "https://example.com/success",
+  "wave_launch_url": "https://pay.wave.com/c/cos-18qq25rgr100a",
+  "when_completed": "2021-12-08T10:15:32Z",
+  "when_created": "2021-12-08T10:13:04Z",
+  "when_expires": "2021-12-09T10:13:04Z"
+}

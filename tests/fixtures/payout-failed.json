@@ -1,0 +1,14 @@
+{
+  "id": "pt-185sw98jg1016",
+  "currency": "XOF",
+  "receive_amount": "16000",
+  "fee": "160",
+  "mobile": "+221555144081",
+  "name": "Mame Diop",
+  "status": "failed",
+  "payout_error": {
+    "error_code": "recipient-limit-exceeded",
+    "error_message": "The recipient has reached their monthly limit."
+  },
+  "timestamp": "2022-06-21T10:25:46Z"
+}

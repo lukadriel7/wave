@@ -1,0 +1,32 @@
+{
+  "page_info": {
+    "start_cursor": null,
+    "end_cursor": "TFRfdUZ1MGoyMzVKemtz",
+    "has_next_page": true
+  },
+  "date": "2022-11-07",
+  "items": [
+    {
+      "timestamp": "2022-11-07T14:41:15Z",
+      "transaction_id": "T_V3TFOUE7VU",
+      "transaction_type": "merchant_payment",
+      "amount": "99",
+      "fee": "1",
+      "balance": "10344",
+      "currency": "XOF",
+      "counterparty_name": "Mame Diop",
+      "counterparty_mobile": "+221761110000",
+      "custom_fields": {
+        "account_number": "abc-123"
+      }
+    },
+    {
+      "timestamp": "2022-11-07T14:42:41Z",
+      "transaction_id": "T_2YJNPWMCIY",
+      "amount": "-99",
+      "fee": "-1",
+      "currency": "XOF",
+      "is_reversal": true
+    }
+  ]
+}

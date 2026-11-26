@@ -1,0 +1,13 @@
+{
+  "id": "EV_8bO0d7TwW6Eq",
+  "type": "checkout.session.payment_failed",
+  "data": {
+    "id": "cos-18qq25rgr100a",
+    "payment_status": "failed",
+    "checkout_status": "failed",
+    "last_payment_error": {
+      "code": "insufficient-funds",
+      "message": "Insufficient balance"
+    }
+  }
+}

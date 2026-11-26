@@ -1,0 +1,36 @@
+{
+  "page_info": {
+    "has_next_page": false,
+    "end_cursor": "YzE6YW0tMWFrbjhkeWcwMTAwOA"
+  },
+  "items": [
+    {
+      "id": "am-7lks22ap113t4",
+      "name": "Moustaphas Groceries",
+      "business_sector": null,
+      "business_type": "other",
+      "business_registration_identifier": null,
+      "website_url": "https://groceries.example.com",
+      "payout_fee_structure_name": "one_percent",
+      "checkout_fee_structure_name": "one_fifty_bps",
+      "business_description": "A grocery store in the heart of the city.",
+      "manager_name": "Moustapha",
+      "when_created": "2022-06-21T09:56:29Z",
+      "is_locked": true
+    },
+    {
+      "id": "am-2rtmi4j8973vq",
+      "name": "Fancy Fintech",
+      "business_sector": "b2b services/integrations",
+      "business_type": "fintech",
+      "business_registration_identifier": "A-12234-M",
+      "website_url": "https://fancy-fintech.example.com/",
+      "payout_fee_structure_name": "one_fifty_bps",
+      "checkout_fee_structure_name": "one_fifty_bps",
+      "business_description": "A fintech company that provides payment solutions.",
+      "manager_name": "Alice",
+      "when_created": "2022-08-11T13:31:42Z",
+      "is_locked": false
+    }
+  ]
+}

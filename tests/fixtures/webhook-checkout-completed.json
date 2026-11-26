@@ -1,0 +1,14 @@
+{
+  "id": "EV_QvEZuDSQbLdI",
+  "type": "checkout.session.completed",
+  "data": {
+    "id": "cos-18qq25rgr100a",
+    "amount": "1000",
+    "currency": "XOF",
+    "payment_status": "succeeded",
+    "checkout_status": "complete",
+    "client_reference": "order-123",
+    "transaction_id": "TCN4Y4ZC3FM",
+    "when_completed": "2021-12-08T10:15:32Z"
+  }
+}
