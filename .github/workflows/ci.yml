@@ -25,6 +25,10 @@ jobs:
       - run: npm run format:check
       - run: npm test
       - run: npm run build
+      # Re-runs prepack and assembles the tarball, so a broken `files`/prepack setup fails CI.
+      - name: Validate package tarball
+        if: matrix.node == 22
+        run: npm pack --dry-run
 
   bun:
     name: Bun ${{ matrix.bun }}

@@ -2,8 +2,6 @@
   "name": "@lukadriel/wave-sdk",
   "version": "0.1.0",
   "description": "Unified, strongly typed TypeScript SDK for the Wave Business APIs",
-  "license": "Apache-2.0",
-  "author": "Adriel",
   "keywords": [
     "wave",
     "wave-business",
@@ -13,6 +11,16 @@
     "sdk",
     "typescript"
   ],
+  "homepage": "https://github.com/lukadriel7/wave#readme",
+  "bugs": {
+    "url": "https://github.com/lukadriel7/wave/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukadriel7/wave.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Adriel",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -20,7 +28,8 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",
@@ -32,7 +41,11 @@
   ],
   "sideEffects": false,
   "engines": {
-    "node": ">=22"
+    "node": ">=22",
+    "bun": ">=1.4"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
@@ -44,7 +57,8 @@
     "lint": "oxlint .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm run lint && npm test"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

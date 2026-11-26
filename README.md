@@ -8,7 +8,8 @@ Payouts, Balance & Reconciliation, Checkout, Aggregated Merchants, and Webhooks.
 - **Financial safety first.** Idempotency keys on documented mutations, retries only where the
   operation is provably safe, and a fresh signature for every attempt.
 - **Documentation-faithful types.** Amounts stay strings, field names match the API, and every
-  documented discrepancy is recorded in [docs/documentation-gaps.md](docs/documentation-gaps.md).
+  documented discrepancy is recorded in
+  [docs/documentation-gaps.md](https://github.com/lukadriel7/wave/blob/main/docs/documentation-gaps.md).
 
 ## Requirements
 
@@ -423,7 +424,7 @@ published by Wave, so their `data` is typed as `unknown`.
 - Wave retries for up to 3 days when the response is not 2xx.
 - Events may be missed, duplicated, or delivered out of order.
 - Whitelist Wave's published source IP ranges; see
-  [docs/security.md](docs/security.md#webhook-source-ip-allowlist).
+  [docs/security.md](https://github.com/lukadriel7/wave/blob/main/docs/security.md#webhook-source-ip-allowlist).
 
 ## Production security recommendations
 
@@ -440,9 +441,9 @@ published by Wave, so their `data` is typed as `unknown`.
 
 ## API coverage and documentation gaps
 
-- [API coverage matrix](docs/api-coverage.md)
-- [Documentation discrepancies and gaps](docs/documentation-gaps.md)
-- [Security model](docs/security.md)
+- [API coverage matrix](https://github.com/lukadriel7/wave/blob/main/docs/api-coverage.md)
+- [Documentation discrepancies and gaps](https://github.com/lukadriel7/wave/blob/main/docs/documentation-gaps.md)
+- [Security model](https://github.com/lukadriel7/wave/blob/main/docs/security.md)
 
 ## TypeScript design
 
@@ -455,7 +456,8 @@ published by Wave, so their `data` is typed as `unknown`.
 
 ## Examples
 
-Runnable examples live in [examples/](examples/):
+Runnable examples live in
+[examples/](https://github.com/lukadriel7/wave/tree/main/examples):
 
 ```bash
 WAVE_API_KEY=... npx tsx examples/payout.ts
@@ -479,7 +481,8 @@ npm pack --dry-run
 ```
 
 Linting uses [Oxlint](https://oxc.rs/docs/guide/usage/linter) and formatting uses
-[Oxfmt](https://oxc.rs/docs/guide/usage/formatter); see [docs/tooling.md](docs/tooling.md) for the
+[Oxfmt](https://oxc.rs/docs/guide/usage/formatter); see
+[docs/tooling.md](https://github.com/lukadriel7/wave/blob/main/docs/tooling.md) for the
 ESLint/Prettier mapping and known coverage gaps.
 
 Bun compatibility is validated after a build:
@@ -489,6 +492,33 @@ npm run build
 npm run smoke:bun
 ```
 
+`npm pack` and `npm publish` run the `prepack` script, which rebuilds `dist/` so the tarball never
+ships stale or missing JavaScript and declaration files. The tarball contains `dist/`, `src/` (needed
+by the declaration maps), `README.md`, `CHANGELOG.md`, `LICENSE`, and `NOTICE` only.
+
+## Releasing
+
+Releases are published manually by a maintainer who is authenticated to the `@lukadriel` npm scope.
+CI validates the commit but does not publish.
+
+1. Bump the version: `npm version <patch|minor|major> --no-git-tag-version`.
+2. Move the `[Unreleased]` entries in [CHANGELOG.md](https://github.com/lukadriel7/wave/blob/main/CHANGELOG.md)
+   into a new `## [x.y.z] - YYYY-MM-DD` section and update the comparison links.
+3. Run the full gate:
+   `npm ci && npm run typecheck && npm run lint && npm run format:check && npm test`.
+4. Inspect the tarball with `npm pack --dry-run`: it must contain `dist/index.js`,
+   `dist/index.d.ts`, `package.json`, `README.md`, `CHANGELOG.md`, `LICENSE`, and `NOTICE`, and must
+   not contain `tests/`, `examples/`, `.env*`, or build configuration.
+5. Publish with `npm publish`. `prepublishOnly` re-runs typecheck, lint, and tests, then `prepack`
+   rebuilds `dist/`. The package is published publicly under the scope through
+   `publishConfig.access`.
+6. Push the commit and tag, then create a GitHub release whose notes mirror the new changelog
+   section.
+
+The repository must be clean before tagging; never commit API keys, signing secrets, or `.env` files.
+
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache License 2.0. See
+[LICENSE](https://github.com/lukadriel7/wave/blob/main/LICENSE) and
+[NOTICE](https://github.com/lukadriel7/wave/blob/main/NOTICE).
